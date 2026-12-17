@@ -99,4 +99,4 @@ dual licensed as above, without any additional terms or conditions.
 
 ---
 
-[Distortionary.com](https://distortionary.com)
+8bf-host is maintained by [Distortionary](https://distortionary.com).
